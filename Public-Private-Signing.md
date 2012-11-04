@@ -2,11 +2,11 @@ For [Digital Signatures](http://en.wikipedia.org/wiki/Digital_signature) [Keycza
 
 You can use the KeyczarTool.exe to create an [DSA] signing key set by
 ```bat
-KeyczarTool create --location=path_to_private_key_set --purpose=sign --assymetric
+KeyczarTool create --location=path_to_private_key_set --purpose=sign --asymmetric
 ```
 or an [RSA] signing keyset
 ```bat
-KeyczarTool create --location=path_to_private_key_set --purpose=sign --assymetric=rsa
+KeyczarTool create --location=path_to_private_key_set --purpose=sign --asymmetric=rsa
 ```
 Then generate a primary private keyset
 ```bat
