@@ -6,4 +6,4 @@
  * [Public/Private Key Encryption](wiki/Public-Private-Encrytion)
  * [Session Encryption](wiki/Session-Encryption)
  * [Importing Keys](wiki/Importing-Keys)
- * [Encrypted Keysets](wiki/Encrypted-Key-Sets)
+ * [Additional Types of Key Sets](wiki/Additional-Key-Sets)
