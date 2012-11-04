@@ -2,7 +2,7 @@
 
  * [Authenticated Signing](wiki/Mac-Signing)
  * [Public/Private Key Signing](wiki/Public-Private-Signing)
- * [Basic Authenticated Encryption](wiki/Basic-Encryption)
+ * [Authenticated Encryption](wiki/Authenticated-Encryption)
  * [Public/Private Key Encryption](wiki/Public-Private-Encrytion)
  * [Session Encryption](wiki/Session-Encryption)
  * [Importing Keys](wiki/Importing-Keys)
