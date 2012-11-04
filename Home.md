@@ -7,3 +7,4 @@
  * [Session Encryption](wiki/Session-Encryption)
  * [Importing Keys](wiki/Importing-Keys)
  * [Additional Types of Key Sets](wiki/Additional-Key-Sets)
+ * [Additional Signing Modes](wiki/Additional-Signing-Modes)
