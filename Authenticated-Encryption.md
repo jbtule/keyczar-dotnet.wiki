@@ -1,9 +1,36 @@
-For [Authenticated Encryption](http://en.wikipedia.org/wiki/Authenticated_encryption), [Keyczar][] uses [Encrypt-Then-Mac](http://crypto.stackexchange.com/a/205) using [AES][] and [HMac-Sha1][]. The C# version additionally (and unofficially) offers an [AEAD][] [AES][] mode [GCM][].
+For [Authenticated Encryption](http://en.wikipedia.org/wiki/Authenticated_encryption), [Keyczar][] uses [Encrypt-Then-Mac][] using [AES][] and [HMac-Sha1][]. The dotnet version additionally (and unofficially) offers an [AEAD][] [AES][] mode [GCM][].
 
 ### Standard Encrypt-Then-Mac
 
+Use the `KeyczarTool.exe` to create an symmetric crypt key set
+```bat
+KeyczarTool create --location=path_to_key_set --purpose=crypt
+```
+then use the tool to create a primary crypt key
+```bat
+KeyczarTool addkey --location=path_to_key_set --status=primary
+```
+In your project to encrypt,
+```csharp
+using(var encrypter = new Encrypter("path_to_key_set"))
+{
+     return encrypter.Encrypt(plaintext);
+}
+```
+Then to decrypt,
+```csharp
+using(var crypter = new Crypter("path_to_key_set"))
+{
+     return crypter.Decrypt(plaintext);
+}
+```
+
 
 ### Unofficial [AES][]-[GCM][]
+The only difference to the standard mode is when using the `KeyczarTool.exe` to create an symmetric crypt key set, pass the unofficial flag
+```bat
+KeyczarTool create --location=path_to_key_set --purpose=crypt --unofficial
+```
 
 
 [GCM]:http://en.wikipedia.org/wiki/GCM_mode
@@ -11,3 +38,4 @@ For [Authenticated Encryption](http://en.wikipedia.org/wiki/Authenticated_encryp
 [AES]:http://en.wikipedia.org/wiki/Advanced_Encryption_Standard
 [Keyczar]:http://keyczar.org
 [HMAC-Sha1]:http://en.wikipedia.org/wiki/HMAC
+[Encrypt-Then-Mac]:http://crypto.stackexchange.com/a/205
