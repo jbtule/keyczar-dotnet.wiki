@@ -17,6 +17,23 @@ Then export a public keyset
 KeyczarTool pubkey --location=path_to_private_key_set --destination=path_to_public_key_set
 ```
 
+In your project you can generate a signature
+```csharp
+using (var signer = new Signer("path_to_private_key_set"))
+{
+    return signer.Sign(plaintext);
+}
+```
+
+And verify it
+```csharp
+using (var verifier = new Verifier("path_to_public_key_set"))
+{
+    return verifier.Verify(plaintext, signature);
+}
+```
+
+See Also [Additional Signing Modes](Additional-Signing-Modes)
 
 
 [Keyczar]:http://keyczar.org
