@@ -1,9 +1,9 @@
 ### Keyczar dotnet Wiki
 
- * [Authenticated Signing](MacSigning)
- * [Public/Private key Signing](PublicPrivateSigning)
- * [Basic Authenticated Encryption](BasicEncryption)
- * [Public/Private Key Encryption](PublicPrivateEncrytion)
- * [Session Encryption](SessionEncryption)
- * [Importing Keys](ImportingKeys)
- * [Encrypted Keysets](EncryptedKeySets)
+ * [Authenticated Signing](Mac Signing)
+ * [Public/Private key Signing](Public Private Signing)
+ * [Basic Authenticated Encryption](Basic Encryption)
+ * [Public/Private Key Encryption](Public PrivateE ncrytion)
+ * [Session Encryption](Session Encryption)
+ * [Importing Keys](Importing Keys)
+ * [Encrypted Keysets](Encrypted Key Sets)
