@@ -11,14 +11,14 @@ KeyczarTool addkey --location=path_to_key_set --status=primary
 
 In your project you can generate a signature
 ```csharp
-using (var signer = new Signer("path_to_keyset"))
+using (var signer = new Signer("path_to_key_set"))
 {
     return signer.Sign(plaintext);
 }
 ```
 And verify it
 ```csharp
-using (var verifier = new Verifier("path_to_keyset"))
+using (var verifier = new Verifier("path_to_key_set"))
 {
     return verifier.Verify(plaintext, signature);
 }
