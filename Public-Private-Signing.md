@@ -8,7 +8,7 @@ or an [RSA] signing keyset
 ```bat
 KeyczarTool create --location=path_to_private_key_set --purpose=sign --asymmetric=rsa
 ```
-Then generate a primary private keyset
+Then generate a primary private key
 ```bat
 KeyczarTool addkey --location=path_to_private_key_set --status=primary
 ```
