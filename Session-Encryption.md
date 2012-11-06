@@ -1,6 +1,6 @@
 Because [Public Key Cryptography](http://en.wikipedia.org/wiki/Public-key_cryptography) is a slow and expensive and better suited to small amounts of data. Keyczar has a built in API that mixes asymmetric and symmetric encryption.  It requires an asymmetric key set as show in [Public/Private Encryption](Public-Private-Encryption) and uses that the public key to encrypt a random AES key and random HMAC key stored as `SessionMaterial` and then encrypts your plaintext with that AES key, so that if you provide that `SessionMaterial` with the private key you can decrypt the plaintext.
 
-So for encryption, to encrypt
+So for encryption and creating the session
 ```csharp
 string sessionMaterial;
 string cipherText;
@@ -11,7 +11,7 @@ using(var sessionCrypter = new SessionCrypter(encrypter))
   cipherText = sessionCrypter.Encrypt(plaintext);
 }
 ```
-To decrypt from a session
+Then to decrypt from a session
 ```csharp
 using(var crypter = new Crypter("path_to_private_key_set"))
 using(var sessionCrypter = new SessionCrypter(crypter, sessionMaterial))
