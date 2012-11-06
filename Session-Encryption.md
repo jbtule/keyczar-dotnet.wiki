@@ -19,3 +19,28 @@ using(var sessionCrypter = new SessionCrypter(crypter, sessionMaterial))
    return sessionCrypter.Decrypt(cipherText);
 }
 ```
+
+### Unofficial
+
+The C# api also has an alternative format for packing the symmetric key that makes the key type flexible.
+
+So for encryption and creating the session
+```csharp
+string sessionMaterial;
+string cipherText;
+using(var encrypter = new Encrypter("path_to_public_key_set"))
+using(var sessionCrypter = new SessionCrypter(encrypter, symmetricKeyType: KeyType.AES_AEAD, keyPacker: new BsonSessionKeyPacker()))
+{
+  sessionMaterial =sessionCrypter.SessionMaterial;
+  cipherText = sessionCrypter.Encrypt(plaintext);
+}
+```
+Then to decrypt from a session
+```csharp
+using(var crypter = new Crypter("path_to_private_key_set"))
+using(var sessionCrypter = new SessionCrypter(crypter, sessionMaterial, keyPacker: new BsonSessionKeyPacker()))
+{
+   return sessionCrypter.Decrypt(cipherText);
+}
+```
+
