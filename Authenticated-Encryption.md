@@ -21,7 +21,7 @@ Then to decrypt,
 ```csharp
 using(var crypter = new Crypter("path_to_key_set"))
 {
-     return crypter.Decrypt(plaintext);
+     return crypter.Decrypt(ciphertext);
 }
 ```
 
