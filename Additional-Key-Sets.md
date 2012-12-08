@@ -11,7 +11,7 @@ This is the standard key set format and is a directory of json files on disk.
 Uses a Crypter with a separate key set to decrypt the keys of a base key set.
 
 ### PbeKeySet : transforming key set
-    Uses a passphrase to decrypt a base key set
+Uses a passphrase to decrypt a base key set
 
 ## Unofficial Key Sets
 
