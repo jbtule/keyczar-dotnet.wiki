@@ -5,10 +5,10 @@ There are two kinds of key sets, a base key set that describe where to get the k
 ##Standard Key Sets
 
 ### plain old KeySet : base key set
-    This is the standard key set format and is a directory of json files on disk.
+This is the standard key set format and is a directory of json files on disk.
 
 ### EncryptedKeySet : transforming key set
-    Uses a Crypter with a separate key set to decrypt the keys of a base key set.
+Uses a Crypter with a separate key set to decrypt the keys of a base key set.
 
 ### PbeKeySet : transforming key set
     Uses a passphrase to decrypt a base key set
