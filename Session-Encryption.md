@@ -3,7 +3,7 @@ Because [Public Key Cryptography](http://en.wikipedia.org/wiki/Public-key_crypto
 So for encryption and creating the session
 ```csharp
 string sessionMaterial;
-string cipherText;
+WebBase64 cipherText;
 using(var encrypter = new Encrypter("path_to_public_key_set"))
 using(var sessionCrypter = new SessionCrypter(encrypter))
 {
