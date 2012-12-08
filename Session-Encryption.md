@@ -19,7 +19,7 @@ using(var sessionCrypter = new SessionCrypter(crypter, sessionMaterial))
    return sessionCrypter.Decrypt(cipherText);
 }
 ```
-note: If you are wondering what a [WebBase64] is it's a static type for a Web safe base64 encoded string.
+note: If you are wondering what a [WebBase64](WebBase64) is, it's a static type for a web safe base64 encoded string.
 ### Unofficial
 
 The C# api also has an alternative format for packing the symmetric key that makes the key type flexible.
