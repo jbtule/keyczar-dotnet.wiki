@@ -7,9 +7,21 @@ There are two kinds of key sets, a base key set that describe where to get the k
 ### plain old KeySet : base key set
 This is the standard key set format and is a directory of json files on disk.
 
+```csharp
+var keySet = new KeySet("path_to_keyset");
+```
+
 ### EncryptedKeySet : transforming key set
 Uses a Crypter with a separate key set to decrypt the keys of a base key set.
 
+```csharp
+using(var crypter= new Crypter("path_to_encrypting")){
+    var encKeySet = new EncrytedKeySet(keySet, crypter);
+    using(var otherCrypter = new Crypter(encKeySet)){
+       //do stuff
+    }
+}
+```
 ### PbeKeySet : transforming key set
 Uses a passphrase to decrypt a base key set
 
