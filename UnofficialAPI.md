@@ -1,3 +1,3 @@
 Unofficial API features, do not exist in the core Java/C++/Python API, they are C# only. If you require interoperability do not use an unofficial feature, they are easily as they are all in the `Unofficial` namespace.
 
-This will help in the future if any unofficial feature is added official to other versions of Keyczar, the unofficial version will remain marked obsolete and remain for legacy compatibility, allowing the standard version to be created without conflick.
+This will help in the future if any unofficial feature is added official to other versions of Keyczar, the unofficial version will remain marked obsolete and remain for legacy compatibility, allowing the standard version to be created without conflict.
