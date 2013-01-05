@@ -1,12 +1,12 @@
 For [Message Authentication Code](http://en.wikipedia.org/wiki/Message_authentication_code) signing [Keyczar](http://keyczar.org) uses [HMAC-Sha1](http://en.wikipedia.org/wiki/HMAC).
 
-Use the `KeyczarTool.exe` to create an symmetric signing key set
+Use the [KeyczarTool](KeyczarTool) to create an symmetric signing key set
 ```bat
-KeyczarTool create --location=path_to_key_set --purpose=sign
+:> KeyczarTool.exe create --location=path_to_key_set --purpose=sign
 ```
 then use the tool to create a primary signing key
 ```bat
-KeyczarTool addkey --location=path_to_key_set --status=primary
+:> KeyczarTool.exe addkey --location=path_to_key_set --status=primary
 ```
 
 In your project you can generate a signature

@@ -1,10 +1,12 @@
 ### Keyczar dotnet Wiki
 
- * [Authenticated Signing](wiki/Mac-Signing)
- * [Public/Private Key Signing](wiki/Public-Private-Signing)
- * [Authenticated Encryption](wiki/Authenticated-Encryption)
- * [Public/Private Key Encryption](wiki/Public-Private-Encrytion)
- * [Session Encryption](wiki/Session-Encryption)
- * [Importing/Exporting Keys](wiki/Importing-Exporting-Keys)
- * [Additional Types of Key Sets](wiki/Additional-Key-Sets)
- * [Additional Signing Modes](wiki/Additional-Signing-Modes)
+ * [Authenticated Signing](wiki/Mac-Signing) - *HMac*
+ * [Public/Private Key Signing](wiki/Public-Private-Signing) - *DSA or RSA*
+ * [Authenticated Encryption](wiki/Authenticated-Encryption) - *AES then HMac or AES-GCM*
+ * [Public/Private Key Encryption](wiki/Public-Private-Encrytion) - *RSA*
+ * [Session Encryption](wiki/Session-Encryption) - *Asymmetric & Symmetric Combo*
+ * [Importing/Exporting Keys](wiki/Importing-Exporting-Keys) - *Third party key import*
+ * [Additional Types of Key Sets](wiki/Additional-Key-Sets) - *Extensible Key Sets, Encrypting or Disk Storage Alternatives*
+ * [Additional Signing Modes](wiki/Additional-Signing-Modes) - *More digest signature formats*
+ * [KeyczarTool.exe usage](wiki/KeyczarTool) - *Tool to manage key sets*
+ * [KeySetManage API](wiki/KeyManage) - *API to manage key sets*

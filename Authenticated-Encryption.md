@@ -2,13 +2,13 @@ For [Authenticated Encryption](http://en.wikipedia.org/wiki/Authenticated_encryp
 
 ### Standard Encrypt-Then-Mac
 
-Use the `KeyczarTool.exe` to create an symmetric crypt key set
+Use the [KeyczarTool](KeyczarTool) to create an symmetric crypt key set
 ```bat
-KeyczarTool create --location=path_to_key_set --purpose=crypt
+:> KeyczarTool.exe create --location=path_to_key_set --purpose=crypt
 ```
 then use the tool to create a primary crypt key
 ```bat
-KeyczarTool addkey --location=path_to_key_set --status=primary
+:> KeyczarTool.exe addkey --location=path_to_key_set --status=primary
 ```
 In your project to encrypt,
 ```csharp
@@ -26,10 +26,10 @@ using(var crypter = new Crypter("path_to_key_set"))
 ```
 
 
-### Unofficial [AES][]-[GCM][]
-The only difference to the standard mode is when using the `KeyczarTool.exe` to create an symmetric crypt key set, pass the unofficial flag
+### [Unofficial API](UnofficialAPI): [AES][]-[GCM][]
+The only difference to the standard mode is when using the [KeyczarTool](KeyczarTool) to create an symmetric crypt key set, pass the unofficial flag
 ```bat
-KeyczarTool create --location=path_to_key_set --purpose=crypt --unofficial
+:> KeyczarTool.exe create --location=path_to_key_set --purpose=crypt --unofficial
 ```
 
 

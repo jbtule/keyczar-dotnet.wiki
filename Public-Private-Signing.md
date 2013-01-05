@@ -1,20 +1,20 @@
 For [Digital Signatures](http://en.wikipedia.org/wiki/Digital_signature) [Keyczar] uses either [DSA][] or [RSA][].
 
-You can use the `KeyczarTool.exe` to create an [DSA] signing key set by
+You can use the [KeyczarTool](KeyczarTool) to create an [DSA] signing key set by
 ```bat
-KeyczarTool create --location=path_to_private_key_set --purpose=sign --asymmetric
+:> KeyczarTool.exe create --location=path_to_private_key_set --purpose=sign --asymmetric
 ```
 or an [RSA] signing key set
 ```bat
-KeyczarTool create --location=path_to_private_key_set --purpose=sign --asymmetric=rsa
+:> KeyczarTool.exe create --location=path_to_private_key_set --purpose=sign --asymmetric=rsa
 ```
 Then generate a primary private key
 ```bat
-KeyczarTool addkey --location=path_to_private_key_set --status=primary
+:> KeyczarTool.exe addkey --location=path_to_private_key_set --status=primary
 ```
 Then export a public keyset
 ```bat
-KeyczarTool pubkey --location=path_to_private_key_set --destination=path_to_public_key_set
+:> KeyczarTool.exe pubkey --location=path_to_private_key_set --destination=path_to_public_key_set
 ```
 
 In your project you can generate a signature
