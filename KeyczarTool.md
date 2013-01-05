@@ -1,6 +1,6 @@
 ###KeyczarTool
 
-See also the [KeyManage](KeyManage) API for programatic access to these functions.
+See also the [KeySetManage](KeySetManage) API for programatic access to these functions.
 
 ```
 :> KeyczarTool.exe
