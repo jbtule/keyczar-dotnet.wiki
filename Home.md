@@ -9,4 +9,4 @@
  * [Additional Types of Key Sets](wiki/Additional-Key-Sets) - *Extensible Key Sets, Encrypting or Disk Storage Alternatives*
  * [Additional Signing Modes](wiki/Additional-Signing-Modes) - *More digest signature formats*
  * [KeyczarTool.exe usage](wiki/KeyczarTool) - *Tool to manage key sets*
- * [KeySetManage API](wiki/KeyManage) - *API to manage key sets*
+ * [KeySetManage API](wiki/KeySetManage) - *API to manage key sets*
