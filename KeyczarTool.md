@@ -187,5 +187,5 @@ Missing option: location
 Expected usage: KeyczarTool.exe password <options>
 <options> available:
   -l, --location=VALUE       The location of the key set.
-  -r, --remove               The location of the key set.
+  -r, --remove               Remove password from the key set.
 ```
