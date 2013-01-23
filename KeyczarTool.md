@@ -158,22 +158,30 @@ Expected usage: KeyczarTool.exe export <options>
 
 ```
 :> KeyczarTool.exe usekey
-Missing option: location
+Missing option: location, message
 
 'usekey' - Uses keyset to encrypt or sign a message.
 
-Expected usage: KeyczarTool.exe usekey <options>
+Expected usage: KeyczarTool.exe usekey <options> message [extra-parameters...]
 <options> available:
   -l, --location=VALUE       The location of the key set.
+      --location2=VALUE      The locatione of the 2nd key set.
+      --format=VALUE         Output usage for key (crypt|sign|sign-
+                               timeout|sign-vanilla|sign-attached|crypt-
+                               session|crypt-signedsession).
+  -d, --destination=VALUE    The destination location of the operation.
+      --destination2=VALUE   The second destination location of the operation.
   -c, --crypter=VALUE        The location of the crypter key set to crypt the
                                main key set.
+      --crypter2=VALUE       The location of the crypter key set to crypt the
+                               2nd key set.
   -p, --password             Password for crypting the key set or crypter key
                                set.
-  -m, --message=VALUE        The message (uses std in if not set).
-  -d, --destination=VALUE    The destination location of the operation.
-  -f, --file                 The message is a file location.
-  -b, --binary               Use raw binary output.
-  -z, --compression[=VALUE]  Use Compression (zlib|gzip).
+      --password2            Password for crypting the 2nd key set or 2nd
+                               crypter key set.
+      --file                 The message is a file location.
+      --binary               Use raw binary output.
+      --compression[=VALUE]  Use Compression (zlib|gzip).
 ```
 
 ####password
