@@ -2,7 +2,7 @@ All source code and build files can be found in the [dotnet\Keyczar](https://git
 
 # Visual Studio
 
-Official binaries for Keyczar dotnet are build with Visual Studio 2012, but to maintain msbuild and mono compatibility it uses a 2010 solution file format and should work fine from Visual Studio 2010.
+Official binaries for Keyczar dotnet are build with Visual Studio 2012, but to maintain msbuild and mono compatibility it uses a 2010 solution file format and should work fine from Visual Studio 2010. 
 
 # Mono
 
