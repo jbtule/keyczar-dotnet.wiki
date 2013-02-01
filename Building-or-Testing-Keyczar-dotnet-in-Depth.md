@@ -16,7 +16,7 @@ After the nuget packages are restored, just simply open the `Keyczar.sln` in Mon
 
 # Continuos Integration
 
-For building on [Travis CI](travis-ci) which is always on a fresh image of Mono, the follow steps are taken.
+For building on [Travis CI](https://travis-ci.org/jbtule/keyczar-dotnet) which is always on a fresh image of Mono, the follow steps are taken.
 
  1. Mono development tools are installed: `$ sudo apt-get install -qq mono-devel`
  1. Change to the solution directory: `$ cd dotnet/Keyczar/`
@@ -28,8 +28,8 @@ Some of the unit tests create data that later is checked against. If the tests a
 
  1. **include:**Create **exclude:**SecondRun
  1. **include:**SecondRun
- 1. **Exclude:**Create
+ 1. **exclude:**Create
 
 if you do any profiling like code coverage you can exclude the category *Performance* too.
 
- 1. **Exclude:**Create,Performance
+ 1. **exclude:**Create,Performance
