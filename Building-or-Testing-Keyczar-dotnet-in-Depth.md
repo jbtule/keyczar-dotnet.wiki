@@ -24,7 +24,9 @@ For building on [Travis CI](https://travis-ci.org/jbtule/keyczar-dotnet) which i
  1. Build the solution: `$ xbuild Keyczar.sln`
  1. Run unit tests in alphabetical order: `$ .ci/RunNUnit.sh`
 
-Some of the unit tests create data that later is checked against. If the tests are run in alphabetical order there isn't a problem. If your test runner doesn't work that way, you can run specific categories in the following order.
+# Unit Testing
+
+Some of the unit tests create data that later is checked against. If the tests are run in alphabetical order there isn't a problem. If your [Nunit](nunit.org) test runner doesn't work that way, you can run specific categories in the following order.
 
  1. **include:**Create **exclude:**SecondRun
  1. **include:**SecondRun
