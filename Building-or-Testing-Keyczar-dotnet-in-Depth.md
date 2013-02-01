@@ -26,7 +26,7 @@ For building on [Travis CI](https://travis-ci.org/jbtule/keyczar-dotnet) which i
 
 # Unit Testing
 
-Some of the unit tests create data that later is checked against. If the tests are run in alphabetical order there isn't a problem. If your [Nunit](nunit.org) test runner doesn't work that way, you can run specific categories in the following order.
+Some of the unit tests create data that later is checked against. If the tests are run in alphabetical order there isn't a problem. If your [Nunit](http://nunit.org) test runner doesn't work that way, you can run specific categories in the following order.
 
  1. **include:**Create **exclude:**SecondRun
  1. **include:**SecondRun
