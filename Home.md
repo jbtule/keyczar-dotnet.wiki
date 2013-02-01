@@ -10,4 +10,4 @@
  * [Additional Signing Modes](wiki/Additional-Signing-Modes) - *More digest signature formats*
  * [KeyczarTool.exe usage](wiki/KeyczarTool) - *Tool to manage key sets*
  * [KeySetManage API](wiki/KeySetManage) - *API to manage key sets*
- * [Building or Testing Keyczar dotnet in Depth](wiki/Building or Testing Keyczar dotnet in Depth) - * Source building tips and tricks.
+ * [Building or Testing Keyczar dotnet in Depth](wiki/Building or Testing Keyczar dotnet in Depth) - * Source building tips and tricks*
