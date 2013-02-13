@@ -35,7 +35,13 @@ using (var verifier = new Verifier("path_to_public_key_set"))
 
 See Also [Additional Signing Modes](Additional-Signing-Modes)
 
+### [Unofficial API](UnofficialAPI): [RSA][]-[PSS][]
+The only difference to using the standard mode is when using the [KeyczarTool](KeyczarTool) to create an asymmetric crypt key set, pass the unofficial flag
+```bat
+:> KeyczarTool.exe create --location=path_to_key_set --purpose=crypt --unofficial --asymmetric
+```
 
 [Keyczar]:http://keyczar.org
 [DSA]:http://en.wikipedia.org/wiki/Digital_Signature_Algorithm
 [RSA]:http://en.wikipedia.org/wiki/RSA_(algorithm)
+[PSS]:http://en.wikipedia.org/wiki/PKCS1
