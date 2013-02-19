@@ -8,13 +8,13 @@ Official binaries for Keyczar dotnet are build with Visual Studio 2012, but to m
 
 # Mono
 
-The trick to building in mono is getting the NuGet dependencies to download. The later the version of mono the more likely that the included `MonoRestoreNugetPackages.sh` script will work out of the box. If you have trouble there are some other steps that can be done.
+The trick to building in mono is getting the NuGet dependencies to download. The later the version of mono the more likely that the included `MonoDevelopRestoreNuGet.sh` script will work out of the box. If you have trouble there are some other steps that can be done.
 
  - If you get a security, authentication or encryption error, run `mozroots --import --sync` it updates the root ssl certificates for mono.
  - If you get an error `Could not load type...` your version of Mono is missing `Microsoft.Build.dll` you can get it by either updating it to the latest version of mono or copying it from the latest version of mono.
  - If you get an error "Object reference not set to an instance of an object" or null warning, just run the script again.
 
-After the nuget packages are restored, just simply open the `Keyczar.sln` in MonoDevelop and build, or from the shell use `xbuild Keyczar.sln`
+After the nuget packages are restored, just simply open the `Keyczar.sln` in MonoDevelop and build, or from the shell with `export EnableNuGetPackageRestore=true` use `xbuild Keyczar.sln` 
 
 # Continuos Integration
 
