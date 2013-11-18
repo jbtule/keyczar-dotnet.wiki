@@ -1,5 +1,7 @@
 For [Public Key Cryptography](http://en.wikipedia.org/wiki/Public-key_cryptography), [Keyczar][] uses [RSA][]. 
 
+But for more general safer usage, see [Session Encryption](Session-Encryption)
+
 Use the [KeyczarTool](KeyczarTool) to create an asymmetric crypt key set
 ```bat
 :> KeyczarTool.exe create --location=path_to_private_key_set --purpose=crypt --asymmetric
