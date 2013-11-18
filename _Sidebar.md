@@ -1,7 +1,7 @@
  * [[Authenticated Signing|Mac-Signing]]
  * [[Public/Private Key Signing|Public-Private-Signing]]
  * [[Authenticated Encryption|Authenticated-Encryption]]
- * [[Public/Private Key Encryption|Public-Private-Encrytion]] 
+ * [[Public/Private Key Encryption|Public-Private-Encryption]] 
  * [[Session Encryption|Session-Encryption]]
  * [[Importing/Exporting Keys|Importing-Exporting-Keys]]
  * [[Additional Types of Key Sets|Additional-Key-Sets]]
