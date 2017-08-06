@@ -1,4 +1,4 @@
-###KeyczarTool
+### KeyczarTool
 
 See also the [KeySetManage](KeySetManage) API for programatic access to these functions.
 
@@ -57,7 +57,7 @@ Expected usage: KeyczarTool.exe addkey <options>
   -g, --padding=VALUE        RSA Padding (oaep|pkcs).
 ```
 
-####pubkey
+#### pubkey
 
 ```
 :> KeyczarTool.exe pubkey
@@ -75,7 +75,7 @@ Expected usage: KeyczarTool.exe pubkey <options>
                                set.
 ```
 
-####promote
+#### promote
 
 ```
 :> KeyczarTool.exe promote
@@ -89,7 +89,7 @@ Expected usage: KeyczarTool.exe promote <options>
   -v, --version=VALUE        The key version.
 ```
 
-####demote
+#### demote
 
 ```
 :> KeyczarTool.exe demote
@@ -103,7 +103,7 @@ Expected usage: KeyczarTool.exe demote <options>
   -v, --version=VALUE        The key version.
 ```
 
-####revoke
+#### revoke
 
 ```
 :> KeyczarTool.exe revoke
@@ -117,7 +117,7 @@ Expected usage: KeyczarTool.exe revoke <options>
   -v, --version=VALUE        The key version.
 ```
 
-####importkey
+#### importkey
 
 ```
 :> KeyczarTool.exe importkey
@@ -136,7 +136,7 @@ Expected usage: KeyczarTool.exe importkey <options>
                                set.
 ```
 
-####export
+#### export
 
 ```
 :> KeyczarTool.exe export
@@ -154,7 +154,7 @@ Expected usage: KeyczarTool.exe export <options>
                                set.
 ```
 
-####usekey
+#### usekey
 
 ```
 :> KeyczarTool.exe usekey
@@ -184,7 +184,7 @@ Expected usage: KeyczarTool.exe usekey <options> message [extra-parameters...]
       --compression[=VALUE]  Use Compression (zlib|gzip).
 ```
 
-####password
+#### password
 
 ```
 :> KeyczarTool.exe password
