@@ -4,27 +4,15 @@ All source code and build files can be found in the [Keyczar](https://github.com
 ```
 # Visual Studio
 
-Official binaries for Keyczar dotnet are build with Visual Studio 2012, but to maintain msbuild and mono compatibility it uses a 2010 solution file format and should work fine from Visual Studio 2010. 
+Official binaries for Keyczar dotnet are built with msbuild 15. If you use Visual Studio 2017 unload the Keyczar.Tool-Minimized project, it only works with msbuild directly, rider, and visual studio for mac.
 
 # Mono
 
-The trick to building in mono is getting the NuGet dependencies to download. The later the version of mono the more likely that the included `MonoDevelopRestoreNuGet.sh` script will work out of the box. If you have trouble there are some other steps that can be done.
-
- - If you get a security, authentication or encryption error, run `mozroots --import --sync` it updates the root ssl certificates for mono.
- - If you get an error `Could not load type...` your version of Mono is missing `Microsoft.Build.dll` you can get it by either updating it to the latest version of mono or copying it from the latest version of mono.
- - If you get an error "Object reference not set to an instance of an object" or null warning, just run the script again.
-
-After the nuget packages are restored, just simply open the `Keyczar.sln` in MonoDevelop and build, or from the shell with `export EnableNuGetPackageRestore=true` use `xbuild Keyczar.sln` 
+With the latest beta of mono that has msbuild 15.3, building on mono works great. 
 
 # Continuos Integration
 
-For building on [Travis CI](https://travis-ci.org/jbtule/keyczar-dotnet) which is always on a fresh image of Ubuntu, the follow steps are taken.
-
- 1. Mono development tools are installed: `$ sudo apt-get install -qq mono-devel`
- 1. Change to the solution directory: `$ cd dotnet/Keyczar/`
- 1. Run mozroots and nuget with local copy of Microsoft.Build.dll: `$ .ci/RestoreNugetPackages.sh`
- 1. Build the solution: `$ xbuild Keyczar.sln`
- 1. Run unit tests in alphabetical order: `$ .ci/RunNUnit.sh`
+For building on [Travis CI](https://travis-ci.org/jbtule/keyczar-dotnet) which is always on a fresh image of Ubuntu and Mac. And Appveyor is installed with Visual Studio 2017 Preview for windows builds.
 
 # Unit Testing
 
